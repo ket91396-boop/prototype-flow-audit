@@ -1,0 +1,4 @@
+interface:
+  display_name: "原型对照与业务流程验收"
+  short_description: "根据原型、源码和运行系统生成测试场景，执行联动检查并交付截图对照 Excel"
+  default_prompt: "使用 $prototype-flow-audit，根据提供的原型、源码和测试环境生成场景，实际执行并输出统一的 Excel 对照修改清单。"
